@@ -12,8 +12,9 @@ This repo is deploy-ready but **you must supply your own**:
 
 See **Deployment** below for exact steps. Fill in the two links below once deployed:
 
-- **Live URL:** _TODO — add after deploying frontend_
-- **Repo:** _TODO — add after pushing to GitHub_
+- **Live URL:** https://agent-hub-wheat-ten.vercel.app/
+- **API Doc:** https://agent-hub-xnno.onrender.com/docs
+- **Repo:** https://github.com/Troublesome12/agent-hub
 - **Test account:** create one via the signup form on any agent page, or `POST /agents/{slug}/signup`
 
 ## What this is
